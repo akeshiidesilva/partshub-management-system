@@ -269,7 +269,7 @@ Make sure the following tools are installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/partshub-management-system.git
+git clone https://github.com/akeshiidesilva/partshub-management-system.git
 ```
 
 ### 2. Open the Project
