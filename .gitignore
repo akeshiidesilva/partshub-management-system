@@ -1,0 +1,23 @@
+
+# =====================================
+# PartsHub - Git Ignore Configuration
+# =====================================
+
+# Exclude only the oversized JAR file
+/target/partshub-pro-0.0.1-SNAPSHOT.jar
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive local configuration
+application-local.properties
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
